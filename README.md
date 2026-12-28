@@ -9,7 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="#build-and-run">Build and run</a> ·
+  <strong><a href="https://github.com/msalty/pipin/releases/download/v1.0.0/PIP-in-1.0.0-macOS-universal.zip">Download PIP-in 1.0.0 for Mac</a></strong><br>
+  macOS 14 or later · Apple silicon and Intel · ZIP, 1.94 MB
+</p>
+
+<p align="center">
+  <a href="#install">Install</a> ·
+  <a href="https://github.com/msalty/pipin/releases/tag/v1.0.0">Release notes</a> ·
+  <a href="#build-and-run">Build from source</a> ·
   <a href="#choose-a-python-environment">Environments</a> ·
   <a href="#explore-dependencies">Dependency trees</a> ·
   <a href="#keyboard-shortcuts">Shortcuts</a>
@@ -18,6 +25,15 @@
 ![PIP-in Discover in light mode, showing Python essentials, popular projects, and the Browse all PyPI button](docs/screenshots/discover.png)
 
 PIP-in shows which Python environment you're working in, what's installed there, and which packages depend on each other. Search PyPI, choose a version, and review the interpreter path and pip command before making a change.
+
+## Install
+
+1. [Download the universal Mac app](https://github.com/msalty/pipin/releases/download/v1.0.0/PIP-in-1.0.0-macOS-universal.zip) and double-click the ZIP to extract it.
+2. Drag **PIP-in.app** into **Applications** and open it.
+3. Select a Python environment in the sidebar. You'll need [Python 3.8 or later](https://www.python.org/downloads/macos/) with pip to manage packages. The prebuilt app doesn't require Xcode.
+
+> [!IMPORTANT]
+> PIP-in 1.0.0 is ad hoc signed and has not been notarized by Apple. macOS may block the first launch. Review [Apple’s guidance for downloaded apps](https://support.apple.com/en-us/102445) before deciding whether to open it. The [release notes](https://github.com/msalty/pipin/releases/tag/v1.0.0) include the ZIP’s SHA-256 checksum.
 
 ## Build and run
 
