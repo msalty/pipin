@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs>
+<linearGradient id="bg" x2=".65" y2="1"><stop stop-color="#a18bff"/><stop offset=".48" stop-color="#7958fa"/><stop offset="1" stop-color="#5031cf"/></linearGradient>
+<linearGradient id="left" x2="0" y2="1"><stop stop-color="#f5efff"/><stop offset="1" stop-color="#d6ccff"/></linearGradient>
+<linearGradient id="right" x2=".5" y2="1"><stop stop-color="#cec4ff"/><stop offset="1" stop-color="#9d84ff"/></linearGradient>
+</defs>
+<rect x="6" y="6" width="244" height="244" rx="56" fill="url(#bg)"/>
+<rect x="9" y="9" width="238" height="238" rx="53" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+<path d="M51 87 Q51 80 59 76 L120 44 Q128 40 136 44 L197 76 Q205 80 205 87 L205 165 Q205 172 197 176 L136 209 Q128 213 120 209 L59 176 Q51 172 51 165Z" fill="#5231d0"/>
+<path d="M55 81 L117 48 Q128 42 139 48 L201 81 L128 120Z" fill="white"/>
+<path d="M51 89 L124 128 L124 210 L59 175 Q51 171 51 163Z" fill="url(#left)"/>
+<path d="M132 128 L205 89 L205 163 Q205 171 197 175 L132 210Z" fill="url(#right)"/>
+<path d="M83 65 L101 56 L177 96 L177 131 L158 141 L158 106Z" fill="#7451f7"/>
+<path d="M68 147 L95 161 L95 170 L68 156Z" fill="#8764ff"/>
+</svg>
